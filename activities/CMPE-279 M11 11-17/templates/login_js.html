@@ -3,8 +3,15 @@
         let username = document.forms["loginForm"]["username"].value;
         let password = document.forms["loginForm"]["password"].value;
         if (password == "") {
-            document.write("Account " + username + " needs password field entered!");
-            document.write("<br><a href=/login>try again</a>");
+            const body = document.getElementsByTagName("body")[0];
+            body.replaceChildren();
+            body.innerText = "Account " + username + " needs password field entered!";
+            body.appendChild(document.createElement('br'))
+            const a = document.createElement('a');
+            a.setAttribute('href', '/login');
+            a.innerText = "try again";
+            body.appendChild(a);
+
             return false;
         }
     }
