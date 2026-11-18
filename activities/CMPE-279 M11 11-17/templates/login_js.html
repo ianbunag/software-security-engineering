@@ -1,0 +1,22 @@
+<script type="text/javascript">
+    function validatePasswordLen() {
+        let username = document.forms["loginForm"]["username"].value;
+        let password = document.forms["loginForm"]["password"].value;
+        if (password == "") {
+            document.write("Account " + username + " needs password field entered!");
+            document.write("<br><a href=/login>try again</a>");
+            return false;
+        }
+    }
+</script>
+<head>
+</head>
+{% autoescape false %}
+<form name=loginForm action="/login_action" method="post" onsubmit="return validatePasswordLen()">
+    username: <input type="text" name="username"/>
+    <br/>
+    password: <input type="text" name="password"/>
+    <br/>
+    <input type="submit" value="Submit"/>
+</form>
+{% endautoescape %}
