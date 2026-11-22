@@ -1,0 +1,1 @@
+http://localhost:4280/vulnerabilities/csrf/?password_new=admin&password_conf=admin&Change=Change#
